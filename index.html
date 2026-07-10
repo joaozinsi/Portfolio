@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de João, com projetos de design, front-end e experiências digitais refinadas."
+    />
+    <title>João | Design & Front-end</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#trabalho">Pular para projetos</a>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <main class="site-shell">
+      <section class="hero" id="topo" aria-label="Portfolio hero">
+        <canvas class="motion-canvas" id="motionCanvas" aria-hidden="true"></canvas>
+        <div class="motion-texture" aria-hidden="true"></div>
+        <div class="scanlines" aria-hidden="true"></div>
+
+        <header class="topbar" aria-label="Navegação principal">
+          <a class="brand" href="#topo" aria-label="Início">
+            <span class="brand-mark"></span>
+            <span>João</span>
+          </a>
+
+          <nav class="nav-links" aria-label="Seções do portfolio">
+            <a href="#trabalho">Projetos</a>
+            <a href="#processo">Processo</a>
+            <a href="#contato">Contato</a>
+          </nav>
+        </header>
+
+        <section class="hero-content">
+          <h1>
+            <span>João Gabriel</span>
+            <small>Front-end <span aria-hidden="true">•</span> UI Design</small>
+          </h1>
+          <p class="hero-kicker">
+            Design que prende o olhar. Código que transforma atenção em confiança.
+          </p>
+
+          <div class="hero-actions" aria-label="Ações principais">
+            <a class="button primary" href="#trabalho">Ver projetos</a>
+            <a class="button secondary" href="#contato">Falar sobre um projeto</a>
+            <button
+              class="motion-toggle"
+              id="motionToggle"
+              type="button"
+              aria-pressed="false"
+              aria-label="Pausar motion"
+              title="Pausar motion"
+            ></button>
+          </div>
+        </section>
+
+        <aside class="hero-panel" aria-label="Resumo do perfil">
+          <div>
+            <span class="metric">02</span>
+            <span class="metric-label">projetos selecionados</span>
+          </div>
+          <div>
+            <span class="metric">UI</span>
+            <span class="metric-label">glass UI, motion e front-end</span>
+          </div>
+        </aside>
+
+        <div class="hero-footer" aria-hidden="true">
+          <span>Available for projects</span>
+          <span>Scroll / 01</span>
+        </div>
+      </section>
+
+      <section class="section intro-section" aria-label="Direção do portfolio">
+        <div class="section-kicker">Portfolio em construção contínua</div>
+        <div class="intro-grid">
+          <h2>Design que segura atenção. Front-end que sustenta a experiência.</h2>
+          <p>
+            Este espaço reúne projetos com foco em presença digital, narrativa visual
+            e interfaces responsivas. A base é simples: uma primeira dobra forte,
+            detalhes de interação e páginas que parecem pensadas, não apenas montadas.
+          </p>
+        </div>
+      </section>
+
+      <section class="section work-section" id="trabalho" aria-label="Projetos selecionados">
+        <div class="section-heading">
+          <p class="section-kicker">Trabalhos selecionados</p>
+          <h2>Projetos selecionados que mostram como transformo conceitos em experiências digitais.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-large" id="auri">
+            <a
+              class="project-media"
+              href="https://joaozinsi.github.io/Auri/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir projeto Auri em nova aba"
+            >
+              <img src="./assets/auri-colar-petra.png" alt="Produto de joia do projeto Auri" />
+              <span class="project-index">01</span>
+            </a>
+
+            <div class="project-copy">
+              <p class="project-type">E-commerce / React + Vite</p>
+              <h3>Auri</h3>
+              <p>
+                Uma landing page criada para transformar um catálogo de joias em uma
+                experiência premium, usando fotografia, espaço negativo e uma interface
+                que valoriza cada peça.
+              </p>
+              <div class="tag-row" aria-label="Competências usadas em Auri">
+                <span>UI Design</span>
+                <span>Produto</span>
+                <span>React</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://joaozinsi.github.io/Auri/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver projeto Auri em nova aba"
+              >
+                Ver projeto
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" id="nortada">
+            <a
+              class="project-media"
+              href="https://joaozinsi.github.io/Nortada-2/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir projeto Nortada em nova aba"
+            >
+              <img src="./assets/nortada-hero.png" alt="Imagem principal do projeto Nortada" />
+              <span class="project-index">02</span>
+            </a>
+
+            <div class="project-copy">
+              <p class="project-type">Travel brand / Front-end</p>
+              <h3>Nortada</h3>
+              <p>
+                Um site institucional pensado para vender uma sensação antes de vender um
+                destino. Tipografia, fotografia e microinterações criam uma experiência
+                contemplativa que desperta o desejo de explorar.
+              </p>
+              <div class="tag-row" aria-label="Competências usadas em Nortada">
+                <span>Brand UI</span>
+                <span>Motion</span>
+                <span>Vite</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://joaozinsi.github.io/Nortada-2/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver projeto Nortada em nova aba"
+              >
+                Ver projeto
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process-section" id="processo" aria-label="Processo e capacidades">
+        <div class="section-heading compact">
+          <p class="section-kicker">Como eu construo</p>
+          <h2>Do conceito ao código, cada detalhe é pensado para transmitir confiança.</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card">
+            <span class="capability-number">01</span>
+            <h3>Direção visual</h3>
+            <p>
+              Interfaces construídas para direcionar a atenção do usuário e fortalecer a
+              percepção da marca.
+            </p>
+          </article>
+          <article class="capability-card">
+            <span class="capability-number">02</span>
+            <h3>Front-end preciso</h3>
+            <p>
+              Desenvolvimento limpo, responsivo e organizado para garantir desempenho,
+              manutenção simples e uma experiência consistente.
+            </p>
+          </article>
+          <article class="capability-card">
+            <span class="capability-number">03</span>
+            <h3>Motion com intenção</h3>
+            <p>
+              Microinterações e animações que orientam o usuário sem competir com o
+              conteúdo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contato" aria-label="Contato">
+        <div class="contact-panel">
+          <p class="section-kicker">Próximo projeto</p>
+          <h2>Vamos criar um site que transmita a qualidade da sua empresa desde o primeiro clique.</h2>
+          <p>
+            Desenvolvo landing pages e sites, com foco em percepção de valor, performance
+            e acabamento profissional.
+          </p>
+          <div class="contact-actions" aria-label="Canais de contato">
+            <a
+              class="button primary"
+              href="https://wa.me/5583987364540?text=Ol%C3%A1%2C%20Jo%C3%A3o!%20Tenho%20uma%20ideia%20de%20projeto%20e%20queria%20conversar."
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp de João em nova aba"
+            >
+              WhatsApp
+            </a>
+            <a
+              class="button secondary"
+              href="https://www.linkedin.com/in/joaozinsi"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn de João em nova aba"
+            >
+              LinkedIn
+            </a>
+            <a
+              class="button secondary"
+              href="mailto:joao.simoes01@gmail.com?subject=Novo%20projeto&body=Ol%C3%A1%2C%20Jo%C3%A3o!%20Queria%20conversar%20sobre%20um%20projeto."
+              aria-label="E-mail para João"
+            >
+              E-mail
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
